@@ -1,0 +1,48 @@
+/* ...existing code... */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+.animated-input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s;
+}
+.animated-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+.animated-btn {
+  padding: 0.75rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.animated-btn:hover:not(:disabled) {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+.error { color: red; }
+.success { color: green; }
+.contact-social {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+.contact-info {
+  margin-top: 1rem;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .contact-form { max-width: 100%; }
+  .container { padding: 1rem; }
+}
+/* ...existing code... */
